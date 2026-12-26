@@ -72,9 +72,9 @@ A self-hosted, multi-agent security research and testing environment maintained 
 
 Focus areas: AI Agents · Full-Stack Engineering · Security Tooling
 
-### [NADIR](https://github.com/edwardkenway80/NADIR)
+### NADIR — Private Development
 
-An independent concept for structured municipal data integration, validation, and reporting.
+An independent project direction for structured municipal data integration, validation, and reporting.
 
 Focus areas: Data Engineering · Python · SQLite · PostgreSQL · Reporting
 
