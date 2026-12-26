@@ -1,145 +1,110 @@
+<!-- Profile README for github.com/edwardkenway80 -->
+
+<div align="center">
+
 # Adel Hazreche
 
-### Geospatial & WebGIS Engineer
+### Geospatial Engineer · AI & Full-Stack Developer
 
-I design and build production-oriented geospatial systems, WebGIS applications,
-spatial data infrastructures, and AI-assisted geospatial workflows.
+**Building geospatial software, spatial data platforms, and intelligent digital solutions.**
 
-My focus is on turning complex spatial data into reliable, interactive and
-operational software.
+Algeria 🇩🇿 · Open to remote collaboration
+
+[LinkedIn](https://www.linkedin.com/in/adel-hazreche-28a466356) · [GitHub](https://github.com/edwardkenway80)
+
+</div>
 
 ---
+
+## About
+
+I design and develop software at the intersection of **GIS, software engineering, spatial data, and artificial intelligence**.
+
+My work focuses on turning complex geographic and operational data into practical digital systems — from WebGIS applications and spatial databases to infrastructure platforms, territorial information systems, and AI-assisted workflows.
+
+I have been working with GIS and WebGIS since 2014, combining hands-on geospatial practice with full-stack product development.
 
 ## What I Build
 
-- WebGIS applications
-- Spatial databases and APIs
-- Infrastructure & network GIS
-- GIS data pipelines and automation
-- Offline-first field mapping systems
-- Geospatial AI and remote-sensing workflows
-- Open-source geospatial solutions
+- **Geospatial platforms:** WebGIS, spatial data infrastructures, and digital-twin foundations.
+- **Spatial data engineering:** PostGIS, data modelling, ETL, validation, and geospatial APIs.
+- **Infrastructure GIS:** Network and asset management, field operations, and location intelligence.
+- **GeoAI & remote sensing:** Spatial analysis, satellite imagery workflows, and machine-learning applications.
+- **Full-stack applications:** End-to-end systems with modern web technologies and Python backends.
 
----
+## Technology
 
-## Core Technology
+**GIS & Spatial Data**  
+QGIS · ArcGIS · PostGIS · GeoServer · GDAL/OGR · GeoPandas · GeoJSON
 
-### Geospatial
+**Web Mapping**  
+MapLibre GL JS · Leaflet · OpenLayers · Vector Tiles · PMTiles
 
-`QGIS` `PostGIS` `GeoServer` `GDAL/OGR` `GeoPandas` `GeoJSON` `Spatial SQL`
+**Backend & Data**  
+Python · Django · FastAPI · PostgreSQL · PostGIS · REST APIs
 
-### Web Mapping
+**Frontend**  
+React · TypeScript · JavaScript · HTML · CSS
 
-`MapLibre GL JS` `OpenLayers` `Leaflet` `PMTiles` `Vector Tiles`
+**AI & Earth Observation**  
+GeoAI · Machine Learning · Remote Sensing · Satellite Imagery · Spatial Analytics
 
-### Backend
+**Engineering & Tools**  
+Git · GitHub Actions · Linux · Rust · Node.js
 
-`Python` `Django` `GeoDjango` `FastAPI` `PostgreSQL` `REST APIs`
+## Selected Work
 
-### Frontend
+### AVERGEO — Geospatial Software
 
-`React` `TypeScript` `JavaScript` `HTML` `CSS`
+A product-focused geospatial technology initiative exploring practical solutions for infrastructure networks, territorial addressing, field operations, and spatial intelligence.
 
-### Infrastructure
+Focus areas: WebGIS · Spatial Databases · Infrastructure GIS · GeoAI · Digital Twins
 
-`Docker` `Redis` `Nginx` `Linux` `GitHub Actions`
+### [El Kantara — Geographic Addressing](https://github.com/edwardkenway80/elkantara)
 
-### GeoAI & Remote Sensing
+A municipal WebGIS project for visualizing geographic addressing data and supporting field-oriented address-plate tracking.
 
-`Python` `Machine Learning` `Remote Sensing` `Sentinel-2` `GeoAI`
+Focus areas: WebGIS · Field Mapping · Addressing · GIS Workflows
 
----
+### [ARTEX eK Lab](https://github.com/edwardkenway80/ARTEX_eK-lab)
 
-## Selected Projects
+A self-hosted, multi-agent security research and testing environment maintained in a dedicated lab repository.
 
-### Infrastructure WebGIS
+Focus areas: AI Agents · Full-Stack Engineering · Security Tooling
 
-A production-oriented WebGIS architecture for infrastructure and network
-management.
+### [NADIR](https://github.com/edwardkenway80/NADIR)
 
-**PostGIS · GeoServer · Django · MapLibre · Docker**
+An independent concept for structured municipal data integration, validation, and reporting.
 
-> [View project →](https://github.com/edwardkenway80/infrastructure-webgis)
+Focus areas: Data Engineering · Python · SQLite · PostgreSQL · Reporting
 
----
+> Some projects are private or proprietary. Public descriptions are intentionally limited to avoid exposing implementation details.
 
-### Geospatial Data Pipeline
+## Current Direction
 
-Automated geospatial ETL pipeline for validating, transforming, cleaning
-and publishing spatial datasets.
+**GIS → WebGIS → Spatial Data Engineering → GeoAI → Spatial Intelligence**
 
-**Python · GDAL · GeoPandas · PostGIS**
+I am focused on building dependable software products that connect geographic information with real operational needs.
 
-> Coming soon
+## Collaboration
 
----
+I welcome technical and professional collaboration around:
 
-### Sahara Offline GIS
-
-An offline-first geospatial platform designed for field navigation,
-desert operations and mobile GIS workflows.
-
-**MapLibre · PMTiles · SQLite/SpatiaLite · PWA**
-
-> Coming soon
-
----
-
-### Geospatial AI
-
-Geospatial analysis and remote-sensing workflows combining spatial data,
-machine learning and satellite imagery.
-
-**Python · GeoPandas · Raster Processing · Machine Learning**
-
-> Coming soon
-
----
-
-## Open Source
-
-Interested in contributing to and building with:
-
-- QGIS
-- GDAL
-- PostGIS
-- GeoServer
-- MapLibre
-- OpenStreetMap
-- Open-source geospatial technologies
-
----
-
-## Professional Interests
-
-Open to international remote collaboration in:
-
-- WebGIS development
-- GIS consulting
-- Geospatial software engineering
-- GIS automation
-- Infrastructure & network GIS
-- Spatial data engineering
-- GeoAI
-- Remote sensing
-- Open-source geospatial projects
-
----
-
-## Current Focus
-
-Building practical open-source geospatial systems that combine:
-
-**GIS + Software Engineering + Spatial Databases + Web Mapping + AI**
-
----
+- Geospatial software and WebGIS development
+- Spatial database architecture and PostGIS
+- Infrastructure and utility-network GIS
+- GeoAI and remote-sensing workflows
+- Full-stack development for data-intensive applications
 
 ## Contact
 
-**Adel Hazreche**
+- **LinkedIn:** [adel-hazreche](https://www.linkedin.com/in/adel-hazreche-28a466356)
+- **GitHub:** [@edwardkenway80](https://github.com/edwardkenway80)
 
-Algeria · Remote
+---
 
-Open to international GIS, WebGIS and geospatial software projects.
+<div align="center">
 
+*Geospatial Engineering · Software Development · Spatial Intelligence*
 
+</div>
